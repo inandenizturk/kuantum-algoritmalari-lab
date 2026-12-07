@@ -19,9 +19,13 @@ def sayfa(baslik, icerik):
       <meta charset="utf-8">
       <title>{baslik}</title>
       <style>
-        body {{ font-family: sans-serif; max-width: 860px; margin: 30px auto; padding: 0 16px; line-height: 1.6; }}
-        pre  {{ background: #f4f4f4; padding: 12px; overflow-x: auto; }}
-        .not {{ background: #eef6f1; padding: 10px 14px; border-left: 4px solid #1D9E75; }}
+        body {{ font-family: sans-serif; max-width: 860px; margin: 30px auto; padding: 0 16px; line-height: 1.6;
+        background: #0d1117; color: #e6edf3; }}
+        a    {{ color: #58a6ff; }}
+        h1   {{ color: #7ee787; text-shadow: 0 0 8px #7ee78780; }}
+        pre  {{ background: #161b22; color: #7ee787; padding: 12px; overflow-x: auto;
+        border: 1px solid #30363d; border-radius: 6px; }}
+.not {{ background: #12261e; padding: 10px 14px; border-left: 4px solid #1D9E75; }}    
       </style>
     </head>
     <body>
